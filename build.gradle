@@ -50,7 +50,7 @@ dependencies {
     compileOnly group: "io.kestra", name: "core", version: kestraVersion
     compileOnly group: "io.kestra", name: "script", version: kestraVersion
 
-    implementation("com.yahoo.vespa:vespa-feed-client:8.796.11") {
+    implementation("com.yahoo.vespa:vespa-feed-client:8.797.12") {
         // Kestra's plugin class loader always takes Jackson from core, so a bundled copy is never loaded
         exclude group: "com.fasterxml.jackson.core", module: "jackson-core"
     }
